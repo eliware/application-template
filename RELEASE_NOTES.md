@@ -4,10 +4,15 @@
 
 ### Changed
 
-- Upgrade `@eliware/common` and `@eliware/test` to 17.0.0.
-- Upgrade `dotenv` to 18.0.10 and refresh the npm lockfile.
+- Upgrade `@eliware/common` and `@eliware/test` to 17.0.0, upgrade `dotenv` to 18.0.10, and refresh the npm lockfile.
 - Set the package version and repository directives to 17.0.0.
-- Use a default export for each application module method.
+- Use default exports for application module methods, pass runtime dependencies from the launcher, and update mirrored tests.
+- Update ignore rules for nested generated directories and environment files.
+- Update the README, developer instructions, and GHCR pull command for version 17.0.0.
+
+### Added
+
+- Expand the user guide with application setup, runtime settings, startup and shutdown behavior, image use, and validation steps.
 
 ## 15.0.1 — 2026-10-26
 
