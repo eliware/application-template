@@ -1,6 +1,6 @@
 {
   "name": "@eliware/application-template",
-  "version": "15.0.1",
+  "version": "17.0.0",
   "type": "module",
   "description": "A Node.js application starting point for Eliware projects.",
   "keywords": [
@@ -23,11 +23,11 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^15.0.1",
-    "dotenv": "^18.0.9"
+    "@eliware/common": "^17.0.0",
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@eliware/test": "^15.0.1"
+    "@eliware/test": "^17.0.0"
   },
   "jest": {
     "testEnvironment": "node",

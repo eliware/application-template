@@ -1,4 +1,11 @@
 #!/usr/bin/env node
-import { runtimeDependencies, startApplication } from "../src/main.mjs";
+import { createLogger, registerHandlers, registerSignals } from "@eliware/common";
+import { config } from "dotenv";
+import startApplication from "../src/main.mjs";
 
-startApplication(runtimeDependencies);
+startApplication({
+  loadEnvironment: config,
+  createLogger,
+  registerHandlers,
+  registerSignals,
+});

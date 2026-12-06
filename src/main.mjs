@@ -1,16 +1,7 @@
-import { createLogger, registerHandlers, registerSignals } from "@eliware/common";
-import { config } from "dotenv";
-import { resolveLogLevel } from "./log-level.mjs";
-import { createShutdownHook } from "./shutdown.mjs";
+import resolveLogLevel from "./log-level.mjs";
+import createShutdownHook from "./shutdown.mjs";
 
-export const runtimeDependencies = {
-  loadEnvironment: config,
-  createLogger,
-  registerHandlers,
-  registerSignals,
-};
-
-export function startApplication({
+export default function startApplication({
   loadEnvironment,
   createLogger,
   registerHandlers,

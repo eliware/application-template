@@ -6,7 +6,7 @@ jest.unstable_mockModule("@eliware/common", () => ({
   registerSignals: jest.fn(),
 }));
 jest.unstable_mockModule("dotenv", () => ({ config: jest.fn() }));
-const { startApplication } = await import("../src/main.mjs");
+const { default: startApplication } = await import("../src/main.mjs");
 
 function dependencies() {
   let shutdownHook;

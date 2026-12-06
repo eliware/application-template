@@ -1,5 +1,14 @@
 # Release Notes
 
+## 17.0.0 — 2026-12-06
+
+### Changed
+
+- Upgrade `@eliware/common` and `@eliware/test` to 17.0.0.
+- Upgrade `dotenv` to 18.0.10 and refresh the npm lockfile.
+- Set the package version and repository directives to 17.0.0.
+- Use a default export for each application module method.
+
 ## 15.0.1 — 2026-10-26
 
 ### Changed

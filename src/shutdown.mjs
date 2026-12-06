@@ -1,4 +1,4 @@
-export function createShutdownHook(log) {
+export default function createShutdownHook(log) {
   let stopped = false;
 
   return () => {

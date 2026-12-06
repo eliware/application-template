@@ -1,5 +1,5 @@
 import { expect, jest, test } from "@jest/globals";
-import { createShutdownHook } from "../src/shutdown.mjs";
+import createShutdownHook from "../src/shutdown.mjs";
 
 test("logs shutdown once", () => {
   const log = { info: jest.fn() };

@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { resolveLogLevel } from "../src/log-level.mjs";
+import resolveLogLevel from "../src/log-level.mjs";
 
 test("defaults to info when LOG_LEVEL is not set", () => {
   expect(resolveLogLevel(undefined)).toBe("info");

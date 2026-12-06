@@ -1,19 +1,19 @@
 # Dependencies
-node_modules/
+**/node_modules/
 
 # Version control state
-.git/
+**/.git/
 
 # Test coverage
-coverage/
+**/coverage/
 .nyc_output/
 
 # Build output
-build/
-dist/
+**/build/
+**/dist/
 
 # Generated artifacts and caches
-artifacts/
+**/artifacts/
 .cache/
 
 # Runtime data
@@ -32,7 +32,8 @@ Thumbs.db
 
 # Local agent state
 .agentx*
-generated/
-test-results/
+**/generated/
+**/test-results/
 .env*
-!.env*.example
+!.env.example
+!**/.env.example
