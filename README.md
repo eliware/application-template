@@ -35,18 +35,8 @@ Run `npm ci` from the repository root.
 ## Usage
 
 Follow this README and the [user guide](docs/README.md). Read [release notes](RELEASE_NOTES.md) for release history.
-Run `node bin/application-template.mjs` to start the sample. It loads settings and registers process error handlers and shutdown signal handlers. It does not open a listener.
-Build a local image with `docker build -t application-template .`.
-
-> **Template setup — update these values after you create an application repository.**
->
-> This repository publishes a public starter image on release tags. The image tests GHCR publication and provides a workflow example for template users. It is scaffolding, not a finished application. Do not use it. DevOps may delete it at any time.
->
-> The `eliware/application-template` maintainers own the template image build inputs and platform decision. The workflow leaves `platforms` unset, so the build uses the `ubuntu-latest` runner's platform. The current runner produces `linux/amd64`.
->
-> Use `.github/workflows/ghcr.yaml` as a starting point for a derived application's GHCR workflow. Set image visibility and pull access. Set target platforms to the architectures that the derived application supports. Name the owner for build inputs and architecture decisions. Build and publish an image from the derived application repository.
-
-For a derived application, deploy its image with an approved version tag and its recorded SHA-256 digest. Do not deploy the template image. Publication does not deploy the application.
+Run `node bin/application-template.mjs` to start the sample. It does not open a listener.
+Use the user guide to configure, run, and deploy a derived application. Do not deploy the template image.
 
 ## Development
 

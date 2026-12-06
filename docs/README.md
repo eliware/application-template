@@ -1,47 +1,50 @@
 # Application guide
 
-Use this guide to create and run an application from this template.
-
-> After you create a repository from this template, replace this document with end-user documentation for your repository.
+Use this guide to create, configure, and run an application from this template.
 
 ## Create an application
 
 1. Create a repository from this template.
-2. Set the package name, description, URLs, and keywords.
-3. Replace the sample lifecycle with the application lifecycle.
-4. Keep each source module focused on one task.
-5. Add one test file for each source module.
+2. Replace the package name, description, URLs, keywords, and sample behavior.
+3. Update the README and user guide for the derived application.
+4. Set the image visibility, access, supported platforms, and build owners in its GHCR workflow.
+5. Keep each source module focused on one task and add a matching test file.
 
-## Install and start
+## Install the application
 
 Install Node.js 26 or later and npm 12 or later. Run `npm ci` from the repository root.
 
-Run `node bin/application-template.mjs` to start the sample. It loads `.env`, creates the logger, and registers process error handlers and shutdown signal handlers. It does not open a network listener.
+## Configure the application
 
-## Settings and shutdown
+The sample has no required settings. It reads `.env` when that file exists.
 
-The sample has no required settings. Set `LOG_LEVEL` to `error`, `warn`, `info`, `http`, `verbose`, `debug`, or `silly`. The default is `info`.
+Set `LOG_LEVEL` to `error`, `warn`, `info`, `http`, `verbose`, `debug`, or `silly`. The default is `info`.
+Copy `.env.example` to `.env` when you require a local value. Keep `.env` out of Git.
 
-The application checks `LOG_LEVEL` before it creates the logger. If the value is not listed, startup throws a `TypeError` and does not add process handlers.
+If `LOG_LEVEL` has an unsupported value, startup throws a `TypeError` before it registers process handlers.
 
-Copy `.env.example` to `.env` only when local settings are needed. Keep `.env` out of Git.
+## Run and stop the sample
 
-The application adds process error handlers and shutdown signal handlers. The shutdown function logs the stop message once. Later calls do not write the message again. Keep shutdown behavior in `src/shutdown.mjs` and test repeated calls.
+Run `node bin/application-template.mjs` from the repository root.
 
-## Build and deploy
+The launcher reads `.env`, creates the logger, and registers process error and signal handlers. The sample does not open a network listener.
+
+The sample logs a stop message once when shutdown runs. Repeated shutdown calls do not log the message again.
+
+Add an active task or listener to a derived application when it needs to stay available for requests or jobs.
+
+## Build and deploy an image
 
 Build a local image with `docker build -t application-template .`.
 
-> **Template setup — update these values after you create an application repository.**
->
-> This repository publishes a public starter image on release tags. The image tests GHCR publication and provides a workflow example for template users. It is scaffolding, not a finished application. Do not use it. DevOps may delete it at any time.
->
-> The `eliware/application-template` maintainers own the template image build inputs and platform decision. The workflow leaves `platforms` unset, so the build uses the `ubuntu-latest` runner's platform. The current runner produces `linux/amd64`.
->
-> Use `.github/workflows/ghcr.yaml` as a starting point for a derived application's GHCR workflow. Set image visibility and pull access. Set target platforms to the architectures that the derived application supports. Name the owner for build inputs and architecture decisions. Build and publish an image from the derived application repository.
+The template publishes a public starter image on version tags. The image demonstrates GHCR publication. It is scaffolding and may be removed.
 
-For a derived application, deploy its image with an approved version tag and its recorded SHA-256 digest. Do not deploy the template image. Image publication does not deploy the application. Use the approved deployment process for each derived application.
+The template maintainers own the image build inputs and workflow. The workflow leaves `platforms` unset, so the runner selects the image platform.
 
-## Validate
+Use `.github/workflows/ghcr.yaml` as a starting point for a derived application's workflow. Set image visibility and pull access. Set the platforms that the derived application supports. Name the owners for build inputs and platform choices.
+
+Publish and deploy the derived application's image from its own repository. Use an approved version tag and record its SHA-256 digest. Publication does not deploy an image.
+
+## Validate changes
 
 Run `npm test` before handoff. It runs tests, lint, formatting, audit, package checks, and profile checks.
