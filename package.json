@@ -1,14 +1,16 @@
 {
   "name": "@eliware/application-template",
-  "version": "18.0.0",
+  "version": "19.0.0",
   "type": "module",
-  "description": "A Node.js application starting point for Eliware projects.",
+  "description": "Node.js application template with sample logging, shutdown behavior, and a version-tagged GHCR publication workflow.",
   "keywords": [
-    "application-template",
     "nodejs",
-    "application",
-    "starter",
-    "template"
+    "application-template",
+    "esm",
+    "logging",
+    "shutdown",
+    "containers",
+    "ghcr"
   ],
   "private": true,
   "main": "./bin/application-template.mjs",
@@ -23,11 +25,11 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^18.0.0",
+    "@eliware/common": "^19.0.0",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@eliware/test": "^18.0.0"
+    "@eliware/test": "^19.0.0"
   },
   "jest": {
     "testEnvironment": "node",

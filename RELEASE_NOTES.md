@@ -1,5 +1,14 @@
 # Release Notes
 
+## 19.0.0 — 2026-12-12
+
+### Changed
+
+- Upgrade `@eliware/common` and `@eliware/test` to 19.0.0 and refresh the npm lockfile.
+- Set the package version and repository directives to 19.0.0.
+- Align the package description, keywords, and README description with the approved repository metadata.
+- Update the developer image pull command for version 19.0.0.
+
 ## 18.0.0 — 2026-12-11
 
 ### Changed

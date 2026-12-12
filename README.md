@@ -2,7 +2,7 @@
 
 ## @eliware/application-template [![License](https://img.shields.io/github/license/eliware/application-template)](https://github.com/eliware/application-template/blob/main/LICENSE) [![CI](https://github.com/eliware/application-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/application-template/actions/workflows/ci.yaml)
 
-A Node.js application starting point for Eliware projects.
+Node.js application template with sample logging, shutdown behavior, and a version-tagged GHCR publication workflow.
 
 ## Table of Contents
 
