@@ -45,7 +45,7 @@ Run the full `npm test` suite for final validation before a commit.
 
 Image: ghcr.io/eliware/application-template
 
-Pull command: docker pull ghcr.io/eliware/application-template:v17.0.0
+Pull command: docker pull ghcr.io/eliware/application-template:v18.0.0
 
 Supported tags: vMAJOR.MINOR.PATCH
 
