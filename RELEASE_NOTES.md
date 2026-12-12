@@ -4,9 +4,8 @@
 
 ### Changed
 
-- Upgrade `@eliware/common` and `@eliware/test` to 18.0.0 and refresh the npm lockfile.
-- Set the package version and repository directives to 18.0.0.
-- Update the developer image pull command for version 18.0.0.
+- Upgrade the application template's `@eliware/common` dependency to 18.0.0.
+- Update the GHCR example workflow to use `docker/login-action@v4`.
 
 ## 17.0.0 — 2026-12-06
 
